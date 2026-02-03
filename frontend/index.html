@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Productos y Órdenes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>🛒 Microservicios: Productos y Órdenes</h1>
+    <p>Kubernetes + Docker Hub + FastAPI + PostgreSQL</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>📦 Productos</h2>
+
+      <div class="form">
+        <input id="pname" type="text" placeholder="Nombre del producto" />
+        <input id="pprice" type="number" step="0.01" placeholder="Precio" />
+        <button class="btn" onclick="addProduct()">Crear producto</button>
+      </div>
+
+      <div class="list">
+        <h3>Lista de productos</h3>
+        <ul id="products"></ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🧾 Órdenes</h2>
+
+      <div class="form">
+        <input id="oproduct" type="text" placeholder="Producto (texto)" />
+        <input id="oqty" type="number" placeholder="Cantidad" />
+        <button class="btn" onclick="addOrder()">Crear orden</button>
+      </div>
+
+      <div class="list">
+        <h3>Lista de órdenes</h3>
+        <ul id="orders"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Hecho para práctica de microservicios y Kubernetes ✅</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
